@@ -31,7 +31,7 @@ def draw_transparent_keyboard(img, buttonList, alpha=0.3):
     for button in buttonList:
         x, y = button.pos
         w, h = button.size
-        cv2.rectangle(overlay, (x, y), (x + w, y + h), (0, 180, 255), -1)  # cyan-blue tone
+        cv2.rectangle(overlay, (x, y), (x + w, y + h), (0, 180, 255), -1) 
         cv2.rectangle(overlay, (x, y), (x + w, y + h), (255, 255, 255), 2)  # border
 
         cv2.putText(overlay, button.text, (x + 20, y + 60),
